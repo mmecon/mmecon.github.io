@@ -37,7 +37,7 @@ Germany's 2026 income-tested EV grant versus price caps under automaker pricing 
 
 What observed pass-through reveals about how ownership changes alter the consumer-surplus incidence of marginal cost shocks.
 
-[Request the manuscript](mailto:mirlindimustafa@gmail.com?subject=Paper%20request%3A%20Information%20Order%20and%20Ownership%20Incidence)
+[Read the paper (PDF)]({{ '/papers/information-order-ownership-incidence.pdf' | relative_url }})
 
 ### Home-Market Advantage in Europe's Electric-Vehicle Transition, 2010-2024
 
