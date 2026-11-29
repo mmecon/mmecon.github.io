@@ -3,7 +3,7 @@ main:
   #- title: "Quick-Start Guide"
   #  url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
    - title: "Research"
-     url: https://mmistakes.github.io/minimal-mistakes/about/
+     url: /research/
    - title: "Teaching"
      url: /year-archive/
    - title: "CV"
