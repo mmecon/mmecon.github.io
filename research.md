@@ -27,12 +27,6 @@ Using a discrete-choice model of Norwegian new-vehicle markets, I study how inco
 
 ## Working papers
 
-### Who Gains and What Gets Replaced? Income-Tested versus Price-Capped EV Grants in the German New-Car Market
-
-Germany's 2026 income-tested EV grant versus price caps under automaker pricing and EU fleet limits.
-
-[Request the manuscript](mailto:mirlindimustafa@gmail.com?subject=Paper%20request%3A%20Who%20Gains%20and%20What%20Gets%20Replaced)
-
 ### Information Order and Ownership Incidence in Multiproduct Bertrand Equilibrium
 
 What observed pass-through reveals about how ownership changes alter the consumer-surplus incidence of marginal cost shocks.
@@ -43,9 +37,13 @@ What observed pass-through reveals about how ownership changes alter the consume
 
 Domestic brands' home-market advantage in EU-27 car registrations, for EVs and under purchase grants.
 
-[Request the manuscript](mailto:mirlindimustafa@gmail.com?subject=Paper%20request%3A%20Home-Market%20Advantage)
+[View on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7291588)
 
 ## Work in progress
+
+### Who Gains and What Gets Replaced? Income-Tested versus Price-Capped EV Grants in the German New-Car Market
+
+Germany's 2026 income-tested EV grant versus price caps under automaker pricing and EU fleet limits.
 
 ### Emission Standards, Pooling, and Investment
 
