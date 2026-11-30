@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: academic-section
 title: "Teaching"
 permalink: /teaching/
 author_profile: true

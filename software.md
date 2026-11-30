@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: academic-section
 title: "Software"
 permalink: /software/
 author_profile: true
