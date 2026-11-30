@@ -24,9 +24,7 @@ author_profile: true
   <div class="software-project__meta"><span>Python</span><span>Research software</span></div>
   <h2 id="pyblp_year_supply-title"><a href="https://github.com/mmecon/pyblp_year_supply">PyBLP Year Supply</a></h2>
   <p class="software-project__subtitle">Local demand, national pricing</p>
-  <p>A PyBLP extension for many local demand markets within a common pricing region. Firms choose one price per product across the group, using market-size-weighted demand and supply conditions.</p>
-  <dl><dt>Use it for</dt><dd>Municipality-year demand with country-year pricing, including cost recovery and national merger-price counterfactuals.</dd><dt>Validation</dt><dd>Independent national-profit, analytical-gradient, stock-equivalence, and parallel checks. Municipality scaling benchmarks distinguish fixed-parameter evaluations from full estimation.</dd></dl>
-  <p class="software-project__scope">Grouped supply does not yet support passthrough, supply-side bootstrap, or supply-side optimal instruments. It is separate from PyBLP Fast.</p>
+  <p>Estimates demand across local markets when firms set one national price for each product.</p>
   <div class="software-project__links"><a href="https://github.com/mmecon/pyblp_year_supply">Source code and installation</a><a href="https://github.com/mmecon/pyblp_year_supply/blob/main/benchmarks/municipality-scaling.json">Scaling evidence</a><a href="https://github.com/mmecon/pyblp_year_supply/blob/main/CITATION.cff">Citation</a></div>
 </article>
 
@@ -40,11 +38,6 @@ author_profile: true
   <div class="software-project__links"><a href="https://github.com/mmecon/BBLJulia">Source code and installation</a><a href="https://github.com/mmecon/BBLJulia/blob/main/docs/limitations.md">Model assumptions and limits</a><a href="https://github.com/mmecon/BBLJulia/blob/main/CITATION.cff">Citation</a></div>
 </article>
 
-<div class="software-method-note">
-<h2>Choosing the pricing level</h2>
-<p>Local demand and national supply are different parts of the model. In PyBLP Year Supply, <code>market_ids</code> identifies the local demand market, while <code>pricing_ids</code> groups markets sharing one firm-chosen product price. <code>product_ids</code> matches products across those markets and <code>market_sizes</code> supplies population or household weights.</p>
-<dl><dt>Demand market</dt><dd>Municipality × year</dd><dt>Pricing group</dt><dd>Country × year</dd></dl>
-</div>
 
 <p class="software-footer-note">These are research implementations. The repositories describe tested configurations and known limits. The Python forks share the <code>pyblp</code> import name, so install each in a separate environment. Original contributions are MIT licensed, with upstream authorship and notices retained.</p>
 </div>
