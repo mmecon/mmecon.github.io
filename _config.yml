@@ -19,7 +19,7 @@ locale                   : "en-US"
 title                    : "Mirlind Mustafa"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : "Milind Mustafa"
+name                     : "Mirlind Mustafa"
 description              : "A personal webpage."
 url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
@@ -106,7 +106,7 @@ analytics:
 author:
   name             : "Mirlind Mustafa"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "I am a Ph.D. Candidate"
+  bio              : "Economist. PhD defended November 2026."
   location         : "Oldenburg, DE"
   email            : "mirlind@mirlindecon.com"
   linkedin         : "mirlind-mustafa-932896156"
@@ -273,3 +273,4 @@ defaults:
       comments: # true
       share: true
       related: true
+

@@ -6,7 +6,10 @@ main:
      url: /research/
    - title: "Teaching"
      url: /year-archive/
+   - title: "Software"
+     url: /software/
    - title: "CV"
-     url: /collection-archive/
+     url: /assets/files/Mirlind-Mustafa-CV.pdf
   # - title: "Sitemap"
   #   url: /sitemap/
+
